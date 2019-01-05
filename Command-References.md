@@ -3,7 +3,7 @@ The Prefixes for Alethea are `a!`, `A!` and `##`.
 ## Profile Commands
 Command | Description | Aliases | Works in...
 ------  | ----------- | ------- | -----------
-`start` | Creates a character, if you haven't got one already. | _None_ | DMs and Servrer
+`start` | Creates a character, if you haven't got one already. | _None_ | DMs and Server
 `rename <Name ...>` | Renames your character and sets the nickname as the character in the Server. | _None_ | Server
 `info` | Have your character page DM'd to you | _None_ | Server and DMs
 `show` | Show your character page | _None_ | All Camp channels
