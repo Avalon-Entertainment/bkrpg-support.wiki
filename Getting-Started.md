@@ -2,7 +2,7 @@
 
 # Welcome to The Brass Knights RPG!
 Before you can start with your adventure, you must
-  - Join [The Brass Knight RPG](https://discordapp.com/) Discord Server
+  - Join [The Brass Knight RPG](https://discord.gg/u3GtTUe) Discord Server
   - Have your DMs enabled in the Server
   - Not have Alethea blocked
 You can use `a!`, `A!` and `##` as prefixes for all commands.
