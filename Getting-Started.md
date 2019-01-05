@@ -1,4 +1,4 @@
-<img align="right" src="https://i.imgur.com/eE3GJgb.png" height="200" width="200">
+<img align="right" src="https://i.imgur.com/eE3GJgb.png" height="170" width="170">
 
 # Welcome to The Brass Knights RPG!
 Before you can start with your adventure, you must
