@@ -26,17 +26,17 @@ Command | Description | Aliases | Works in...
 ## Ability commands
 Command | Description | Aliases | Works in...
 ------  | ----------- | ------- | -----------
-`abilities` | Displays a list of abilities available to you | `ab` | Server and DMs
+`abilities` | Displays a list of abilities available to you | `ab` | Camp Channels
 `abilities-dm` | Displays a list of abilities available to your DMs | `abp` | Server and DMs
-`select-ability <Ability position>` | Selecta the ability to use | `selab` | Server and DMs
+`select-ability <Ability position>` | Selects the ability to use | `selab` | Server and DMs
 ## Quest Commands
 Command | Description | Aliases | Works in...
 ------  | ----------- | ------- | -----------
-`quests [Quest position]` | Shows quests available, if `[Quest position]` has not been provided. Otherwise a detailed description of the quest will be sent. | `q` | Server and DMs
-`take-quest <Quest position>` | Accepts a quest | `tq` | Server and DMs
-`my-quests [Quest position]` | Shows your active quests, if `[Quest position]` has not been provided. Otherwise a detailed description of the quest will be sent. | `mq` | Server and DMs
-`turn-in <Quest position>` | Turns in a quest. | _None_ | Server and DMs
-`drop-quest <Quest Position>` | Drops a quest. | dq | Server and DMs
+`quests [Quest position]` | Shows quests available, if `[Quest position]` has not been provided. Otherwise a detailed description of the quest will be sent. | `q` | Camp Channels
+`take-quest <Quest position>` | Accepts a quest | `tq` | Camp Channels
+`my-quests [Quest position]` | Shows your active quests, if `[Quest position]` has not been provided. Otherwise a detailed description of the quest will be sent. | `mq` | Camp Channels
+`turn-in <Quest position>` | Turns in a quest. | _None_ | Camp Channels
+`drop-quest <Quest Position>` | Drops a quest. | dq | Camp Channels
 ## Shop commands
 Command | Description | Aliases | Works in...
 ------  | ----------- | ------- | -----------
@@ -48,7 +48,7 @@ Command | Description | Aliases | Works in...
 `attack [Ability position]` | Attacks an enemy. If no `[Ability position]` has been provided, then your currently selected ability will be used to attack. | `a` | Combat channels
 `flee` | Flees from an encounter | `f` | Combat channels
 `hp` | Shows your character's current HP and MP | _None_ | Server and DMs
-`heal` | Heals your character | _None_ | Outside of combat in Camp-channels and DMs.
+`heal` | Heals your character | _None_ | Outside of combat in Camp-channels.
 
 _All required fields are wrapped with `<>` quotes._
 _Optional fields are wrapped with `[]` quotes._
