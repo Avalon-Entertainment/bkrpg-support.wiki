@@ -12,7 +12,7 @@ To begin your adventure, go to a channel with a 🏕 symbol. These denote camps,
 ⚔️ denotes a battle channel. In order to regain your health, you must use the `a!heal` command in a camp whilst not in combat.
 If you do not, you will probably die.
 
-In that camp channel, use the `start` command (so `a!start`, `A!start` or `##start`). If you check your `inventory`, you can see that you have a Sturdy Stick on your first Inventory slot. You can equip the Sturdy Stick via `a!equip 1`. You also have 50 Stat points you can invest. You can invest them via the `a!increase-stat` command. For more information about Stats can be found [here](https://github.com/Avalon-Entertainment/bkrpg-support/wiki/Stats).
+In that camp channel, use the `start` command (so `a!start`, `A!start` or `##start`). If you check your `inventory`, you can see that you have a Sturdy Stick on your first Inventory slot. You can equip the Sturdy Stick via `a!equip 1`. You also have 50 Stat points you can invest. You can invest them via the `a!increase-stat` command. For more information about Stats can be found [here](../wiki/Stats).
 
 You can also provide the amount you want to increase an stat. For example `a!increase-stat STR 32` would increase your Strength by 32. Otherwise It will default to 5.
 
