@@ -3,7 +3,6 @@
 # Welcome to The Brass Knights RPG!
 **Please note that this page is not complete yet, but should be enough to get you into BK RPG!**
 
-***
 ## Prerequisites
 Before you can start with your adventure, you must
   - Join [The Brass Knight RPG](https://discord.gg/u3GtTUe) Discord Server
