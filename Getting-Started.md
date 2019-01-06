@@ -20,4 +20,4 @@ Before going into fights though, you want to select an Ability first. Go to any 
 
 You can rename your character with `rename <New Name ...>` - This will change your server nickname to match.
 
-If ever you get stuck, you can check the [command references](https://github.com/Avalon-Entertainment/bkrpg-support/wiki/Command-References) to see a full list of commands.
+If ever you get stuck, you can check the [command references](../wiki/Command-References) to see a full list of commands.
