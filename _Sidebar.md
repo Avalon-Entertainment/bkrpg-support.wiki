@@ -1,6 +1,6 @@
 # Overview
 [Getting Started](https://github.com/Avalon-Entertainment/bkrpg-support/wiki/Getting-Started)
-<details><summary><a href="../Command-References">Command References</a></summary>
+<details><summary><a href="../wiki/Command-References">Command References</a></summary>
 
   - [Profile Commands](../wiki/Command-References#profile-commands)
   - [Inventory Commands](../wiki/Command-References#inventory-commands)
