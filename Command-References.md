@@ -1,5 +1,7 @@
 # Command References for Alethea
 The Prefixes for Alethea are `a!`, `A!` and `##`.
+
+
 ## Profile Commands
 Command | Description | Aliases | Works in...
 ------  | ----------- | ------- | -----------
@@ -8,6 +10,8 @@ Command | Description | Aliases | Works in...
 `info` | Have your character page DM'd to you | _None_ | Server and DMs
 `show` | Show your character page | _None_ | All Camp channels
 `increase-stat <Stat code> [Amount of points]` | Increases a Stat on your character. `[Amount of points]`'s default value is 5. | `incStat`, `+s` | DMs and Server
+
+
 ## Inventory commands
 Command | Description | Aliases | Works in...
 ------  | ----------- | ------- | -----------
@@ -17,18 +21,23 @@ Command | Description | Aliases | Works in...
 `drop <Item Position>` | Discards an item (the entire stack) from your Character's Inventory. | `d` | Server and DMs
 `sort` | Sorts your inventory by category | _None_ | Server and DMs
 
+
 ## Talent commands
 Command | Description | Aliases | Works in...
 ------  | ----------- | ------- | -----------
 `show-talents` | Displays a list of talents available to you | `st` | Server and DMs
 `show-talents-dm` | Displays a list of talents available to your DMs | `stp` | Server and DMs
 `talent <Talent Name ...>` | Selects the talent. Make sure you select a new skill. | `tal` | Server and DMs
+
+
 ## Ability commands
 Command | Description | Aliases | Works in...
 ------  | ----------- | ------- | -----------
 `abilities` | Displays a list of abilities available to you | `ab` | Camp Channels
 `abilities-dm` | Displays a list of abilities available to your DMs | `abp` | Server and DMs
 `select-ability <Ability position>` | Selects the ability to use | `selab` | Server and DMs
+
+
 ## Quest Commands
 Command | Description | Aliases | Works in...
 ------  | ----------- | ------- | -----------
@@ -37,11 +46,15 @@ Command | Description | Aliases | Works in...
 `my-quests [Quest position]` | Shows your active quests, if `[Quest position]` has not been provided. Otherwise a detailed description of the quest will be sent. | `mq` | Camp Channels
 `turn-in <Quest position>` | Turns in a quest. | _None_ | Camp Channels
 `drop-quest <Quest Position>` | Drops a quest. | dq | Camp Channels
+
+
 ## Shop commands
 Command | Description | Aliases | Works in...
 ------  | ----------- | ------- | -----------
 `shop` | Shows all items in stock that can be bought. | _None_ | Camp channels
 `buy <Item position>` | Buy an item from the `shop` | _None_ | Camp channels 
+
+
 ## Battle commands
 Command | Description | Aliases | Works in...
 ------  | ----------- | ------- | -----------
@@ -49,6 +62,7 @@ Command | Description | Aliases | Works in...
 `flee` | Flees from an encounter | `f` | Combat channels
 `hp` | Shows your character's current HP and MP | _None_ | Server and DMs
 `heal` | Heals your character | _None_ | Outside of combat in Camp-channels.
+
 
 _All required fields are wrapped with `<>` quotes._
 _Optional fields are wrapped with `[]` quotes._
