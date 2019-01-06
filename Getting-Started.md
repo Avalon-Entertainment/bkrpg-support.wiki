@@ -5,6 +5,7 @@ Before you can start with your adventure, you must
   - Join [The Brass Knight RPG](https://discord.gg/u3GtTUe) Discord Server
   - Have your DMs enabled in the Server
   - Not have Alethea blocked
+
 You can use `a!`, `A!` and `##` as prefixes for all commands.
 
 To begin your adventure, go to a channel with a 🏕 symbol. These denote camps, towns, cities and safe zones.
