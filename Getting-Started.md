@@ -20,15 +20,15 @@ If you do not, you will probably die and lose all progress you made.
 ## Creating your first character
 In that camp channel, use the `start` command (so `a!start`, `A!start` or `##start`).
 
-### Inventory
+## Inventory
 If you check your `inventory` via `a!inventory`, `A!inventory` or `##inventory`, you can see that you have a Sturdy Stick on your first Inventory slot. You can equip the Sturdy Stick via `a!equip 1`.
 
-### Stats
+## Stats
 You also have 50 Stat points you can invest. You can invest them via the `a!increase-stat` command. For more information about Stats can be found [here](../wiki/Stats). Be careful which stats you increase, **you can not refund the stat points!**
 
 You can also provide the amount you want to increase an stat. For example `a!increase-stat STR 32` would increase your Strength by 32. Otherwise It will default to 5.
 
-### Abilities
+## Abilities
 Before going into fights though, you want to select an Ability first. Go to any camp channel typing `a!abilities`. You should see 3 Abilities, each for the stats `STR`, `DEX` and `INT`. The effectiveness of the abilities are based on how many points you invested in the stat. You can select an ability with the `a!select-ability <Ability Position>` command. Finally, you can change your abilities during the fight with the `a!a [Ability Position]` (or `a!attack [Ability Position]`) command. If you provide no ability position, your currently selected Ability will be used.
 
 # Fighting
