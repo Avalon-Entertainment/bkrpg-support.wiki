@@ -63,6 +63,10 @@ Command | Description | Aliases | Works in...
 `hp` | Shows your character's current HP and MP | _None_ | Server and DMs
 `heal` | Heals your character | _None_ | Outside of combat in Camp-channels.
 
+## Other commands
+Command | Description | Aliases | Works in...
+------  | ----------- | ------- | -----------
+news | Gives you the "News" role | _None_ | Camp channels
 
 _All required fields are wrapped with `<>` quotes._
 _Optional fields are wrapped with `[]` quotes._
