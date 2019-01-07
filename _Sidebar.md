@@ -24,6 +24,6 @@
   - [Quest Commands](../wiki/Command-References#quest-commands)
   - [Shop Commands](../wiki/Command-References#shop-commands)
   - [Battle Commands](../wiki/Command-References#battle-commands)
+  - [Other Commands](../wiki/Command-References#other-commands)
 
 </details>
-
