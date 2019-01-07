@@ -17,7 +17,7 @@ Command | Description | Aliases | Works in...
 ------  | ----------- | ------- | -----------
 `inventory [Item Position]` | If no `[Item Position]` has been provided, then all of your items your character currently carries will be sent. A detailed description of the item will be sent if `[Item Position]` has been provided. | `i` | Server and DMs
 `equip <Item Position>` | Equips the Item in `<Item Position>`. | `e` | Server and DMs
-`unequip <Item Position>` | Unequips thw Item in `<Item Position>` | _None_ | Server and DMs
+`unequip <Item Position>` | Unequips thw Item in `<Item Position>` | `ue` | Server and DMs
 `use <Item Position>` | Uses the item in `<Item Position>`. Can be used during combats. | `u` | Server and DMs
 `drop <Item Position>` | Discards an item (the entire stack) from your Character's Inventory. | `d` | Server and DMs
 `sort` | Sorts your inventory by category | _None_ | Server and DMs
