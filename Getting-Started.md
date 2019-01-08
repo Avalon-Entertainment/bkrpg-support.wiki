@@ -46,7 +46,7 @@ Now, if you're set, attack the enemy with the `attack` command. You can also use
 
 ![Image of the attack command being used](https://i.imgur.com/EuQZ1o0.png)
 
-You can only attack every 10 seconds. BK RPG is **not turn-based**. Most enemies can attack every 5 seconds. So if you go away while being in a fight with an Enemy, you might die. But there will be Potion of Resurrections which revive & pull you out of the battle you can obtain by progressing further in the game.
+You can only attack every 10 seconds. BK RPG is **not turn-based**. Most enemies can attack every 5 seconds. So if you go away while being in a fight with an Enemy, you might die. But there will be Potion of Resurrections which revive & pull you out of the battle. You can obtain such a potion by progressing further in the game.
 
 ## Healing
 After you defeated an enemy, go to any 🏕-Channel and use the `heal` command. It will maximize your HP and MP. MP will be important in the future as you obtain more powerful abilities.
