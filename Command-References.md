@@ -10,6 +10,7 @@ Command | Description | Aliases | Works in...
 `info` | Have your character page DM'd to you | _None_ | Server and DMs
 `show` | Show your character page | _None_ | All Camp channels
 `increase-stat <Stat code> [Amount of points]` | Increases a Stat on your character. `[Amount of points]`'s default value is 5. | `incStat`, `+s` | DMs and Server
+`leaderboard` | Displays the Level leaderboard | `lb` | DMs and Server
 
 
 ## Inventory commands
