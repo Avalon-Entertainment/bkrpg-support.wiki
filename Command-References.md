@@ -55,6 +55,7 @@ Command | Description | Aliases | Works in...
 ------  | ----------- | ------- | -----------
 `shop` | Shows all items in stock that can be bought. | _None_ | Camp channels
 `buy <Item position>` | Buy an item from the `shop` | _None_ | Camp channels 
+`guilder-shop` | Displays the Guilder Shop | gs | Camp channels
 
 
 ## Battle commands
